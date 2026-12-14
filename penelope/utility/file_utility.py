@@ -216,7 +216,7 @@ def write_yaml(data: dict, file: str) -> None:
         return yaml.dump(data=data, stream=fp)
 
 
-def update_dict_from_yaml(yaml_file: str, data: dict) -> dict:
+def update_dict_from_yaml(yaml_file: str|None, data: dict) -> dict:
     """Update dict `data` with values found in `yaml_file`."""
     if yaml_file is None:
         return data
