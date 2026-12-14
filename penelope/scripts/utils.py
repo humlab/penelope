@@ -97,7 +97,6 @@ CLI_OPTIONS = {
         help='If true, then low TF words are kept, but masked as "__low_tf__"',
         default=False,
         is_flag=True,
-        type=click.IntRange(1, 99),
     ),
     '--tf-threshold': dict(
         help='Globoal TF threshold filter (words below filtered out)', default=1, type=click.IntRange(1, 99)
@@ -125,7 +124,7 @@ def consolidate_arguments(
     arguments: dict,
     filename_key: str,
     store_opts: bool = True,
-    log_dir: bool = './logs',
+    log_dir: str = './logs',
     sub_dir: bool = False,
 ) -> dict:
     """Updates `arguments` based on values found in file specified by `filename_key`.
