@@ -234,6 +234,9 @@ ignore = ["E501", "E722", "E731"]
 requires = ["setuptools>=62.3"]
 build-backend = "setuptools.build_meta"
 
+[tool.poetry]
+packages = [{ include = "penelope" }]
+
 [tool.setuptools]
 include-package-data = true
 
